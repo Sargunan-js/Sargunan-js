@@ -1,67 +1,86 @@
+
 <div align="center">
 
-# Sargunan J.S
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+my+GitHub;I'm+Sargunan+J.S;Software+Engineer;Full+Stack+Developer;Turning+Ideas+Into+Software" alt="Typing animation" />
 
-### Software Developer | Full Stack Developer
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Sargunan-js&label=PROFILE+VIEWS&color=1F6FEB&style=flat-square" alt="Profile views"/>
+</p>
 
-`Build • Learn • Innovate`
+<p>
+  <b>Software Engineer | Full Stack Developer</b>
+</p>
 
----
+<p>
+  Building meaningful software. Exploring new technologies.
+  Turning ideas into practical solutions.
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Sargunan-js&label=Profile%20Views&color=0e75b6&style=flat)
+<a href="https://github.com/Sargunan-js">
+  <img src="https://img.shields.io/badge/GitHub-Sargunan--js-161B22?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://sargunan-js.github.io/Portfoilo/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
 
+---
+
 ## About Me
 
-I am an Information Technology undergraduate and
-aspiring Software Engineer passionate about building
-scalable, user-focused digital solutions.
+I'm an Information Technology undergraduate interested in software engineering, full-stack development and building useful digital products.
 
-- Full Stack Web Development
-- Data Structures & Algorithms using Java
-- Backend Development & Database Management
-- Software Engineering & System Design
-- Exploring Cloud Computing and Entrepreneurship
+- Developing web applications and exploring backend architecture.
+- Practising Data Structures and Algorithms using Java.
+- Learning database design and API development.
+- Interested in scalable systems and clean software architecture.
+- Continuously learning through practical projects.
 
-## Technical Expertise
+---
 
-**Programming Languages**
+## Tech Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+### Programming Languages
 
-**Frontend Development**
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+### Frontend Development
 
-**Backend Development**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+### Backend & Database
 
-**Database**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres,supabase" />
+</p>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+### Tools & Platforms
 
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman" />
+</p>
 
 ---
 
 ## Featured Projects
 
-Explore my repositories to discover my work in
-web development, software engineering and DSA.
+Here are some areas of development I'm working on.
+
+| Project | Description | Technology |
+|---|---|---|
+| Portfolio | Personal developer portfolio | React / Web |
+| Full Stack Applications | Web application development | React / Node.js |
+| Database Projects | Database design and integration | SQL |
+| Java DSA | Programming and problem-solving practice | Java |
+
+Explore my repositories:
+
+[View All Projects →](https://github.com/Sargunan-js?tab=repositories)
 
 ---
 
@@ -69,9 +88,9 @@ web development, software engineering and DSA.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sargunan-js&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sargunan-js&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sargunan-js&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sargunan-js&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
 
 </div>
 
@@ -79,21 +98,39 @@ web development, software engineering and DSA.
 
 ## Contribution Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Sargunan-js&theme=github-compact&hide_border=true)
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sargunan-js&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+
+</div>
 
 ---
 
-## Connect With Me
-
-- [Portfolio](https://sargunan-js.github.io/Portfoilo/)
-- [GitHub](https://github.com/Sargunan-js)
-
----
+## Contribution Snake
 
 <div align="center">
 
-*Turning ideas into software.*
+<img src="https://raw.githubusercontent.com/Sargunan-js/Sargunan-js/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
 
-**Thank you for visiting my profile.**
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Sargunan-js">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://sargunan-js.github.io/Portfoilo/">
+  <img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile!**
+
+*Learn continuously. Build thoughtfully. Innovate boldly.*
 
 </div>
