@@ -123,7 +123,7 @@ Explore my repositories:
 <a href="https://github.com/Sargunan-js">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://sargunan-js.github.io/Portfoilo/">
+<a href="https://sargunanportfolio.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
